@@ -35,5 +35,5 @@
   { "slug": "pazurek",        "lat": 50.3354,    "lng": 19.6267,    "photos": ["IMG_4546.JPG"] },
   { "slug": "ganek",          "lat": 50.283996,  "lng": 19.538063,  "photos": ["38ED5E54-CD19-41D4-9DB3-BD8C3DC0CEA7.png"] },
   { "slug": "test-bw",        "lat": 50.32,      "lng": 19.6 },
-  { "slug": "wiesiu",         "lat": 50.32,      "lng": 19.6 }
+  { "slug": "wiesiu",         "lat": 50.336567,  "lng": 19.437314 }
 ]
