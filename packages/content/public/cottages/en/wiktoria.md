@@ -5,10 +5,31 @@ occupant: Wiktoria
 virtue: victory
 ---
 
-# Wiktoria's Cottage
+# **Not so long ago,**
 
-> Much has happened here in the history of the town of Olkusz, but what happened recently is truly magic :)
-> Meet the story of Wiktoria.
+
+<br>
+Something happened that, well, really shouldn’t have been possible. :)
+
+Elf Wiktoria had been searching for the perfect place to build her little house for quite some time. When she finally reached an old chestnut tree growing near the Tower and the defensive walls of Olkusz, she immediately felt that this was where a new chapter of her life would begin.
+Can you believe it?!
+Inside the tree trunk, there is a truly special little space, as if the tree itself had been saving it for someone who would one day need it. Wiktoria placed a stone there and built her little house on top of it. The stone was a piece of Parczew conglomerate.
+We have to admit, the name wasn’t particularly charming.
+“Parczew conglomerate” sounded more like something you’d find in a dusty geology textbook than the foundation of a beautiful elf’s home. The name was so awkward that even the pigeons, who usually know everything about everything, needed a moment to pronounce it correctly.
+Fortunately, the stone had no idea what it was called.
+And that was just as well. :)
+Because if it had judged itself by its name, it would never have believed how beautiful it really was.
+Its warm, rusty-red colour reminded everyone of the old defensive walls, the chestnut tree’s bark and Wiktoria’s hair. When the evening sun bathes the area in golden light, it’s hard to tell which shade is more beautiful — the stone or the elf’s chestnut curls.
+Everything began to fall into place.
+The little house looks as though it had always belonged there.
+And nothing could have suited the place better than its owner’s name.
+Wiktoria.
+A name that means victory.
+Not the kind you achieve in a single day.
+Not the kind that comes easily.
+But the kind you build patiently, piece by piece, just as you build a home and make your dreams come true.
+Because true victory isn’t about having everything fall perfectly into place straight away.
+True victory is about finding your place in the world and having the courage to stay there. 
 
 ## Who lives here
 
