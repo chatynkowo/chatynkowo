@@ -12,6 +12,10 @@ Thumbs.db
 node_modules
 dist
 
+# Draft tale transcripts (scripts/transcribe-story.py): working files for
+# proofreading; the proofread text goes into the cottage's page.
+*.transcript.txt
+
 # Secrets and local overrides
 .env
 .env.*.local
