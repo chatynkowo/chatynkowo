@@ -21,7 +21,7 @@ packages/
     scripts/   the public code-hash lookup builder
 supabase/      backend description (README), the Sign in with Apple script and functions/ (the Edge Functions,
                today delete-account); the schema itself is not versioned here
-scripts/       repository-wide checks (conventions)
+scripts/       repository-wide checks (conventions) and the story transcript tool
 ```
 
 Dependencies between packages go one way: `core` and `theme` depend on
@@ -166,6 +166,71 @@ The bar at the top switches between two categories:
 Each category has its own "unsaved" state; switching tabs with unsaved work asks whether to save, discard or stay.
 
 The editor's own interface copy is Polish, for the Polish content team; that is a product choice, not a code convention.
+
+## Story transcripts
+
+The story part of a cottage's page is the tale its recording tells. When
+a recording has no text yet, or the page carries only a short description
+in its place, a draft is made from the sound and then proofread:
+
+```bash
+scripts/transcribe-story.py packages/content/public/assets/stories/pl/tupak.mp3
+```
+
+This writes `tupak.transcript.txt` into the current directory; `-o FILE`
+names another place.
+
+The machine needs `python3` with its `venv` module and `ffmpeg`; the
+script says how to install them when they are missing. Everything else it
+installs itself at the first run and reuses afterwards, nothing of it in
+the repository:
+
+- a Python environment of its own with `faster-whisper`, about 400 MB, in
+  `~/.cache/chatynkowo-stt` (`CHATYNKOWO_STT_HOME` moves it),
+- the Whisper `large-v3` model, about 3 GB, which `faster-whisper`
+  downloads into the Hugging Face cache at the first transcription.
+
+It runs on the processor, without a graphics card. On 16 threads
+(`--threads`) the two runs described below take together somewhat less
+than the recording lasts: about a minute and a half for a two-minute tale.
+
+How the draft is made:
+
+- `ffmpeg` decodes the recording to 16 kHz mono, and the model transcribes
+  it twice with different settings, because the two runs make different
+  mistakes: once with voice detection and with each sentence read in the
+  context of the previous ones, once without either.
+- The first run is the text. A place where the second run heard something
+  else is marked `[?one / other]` (a dash stands for a run that heard
+  nothing there), and a word the model itself was unsure of is marked
+  `[?word]`.
+- Lines the model invents over the music at the edges of a recording
+  ("subtitles by ...", "thanks for watching") are dropped. A sentence
+  repeated in a decoding loop is kept once, and when only the first run
+  fell into a loop the second one becomes the text.
+- A new paragraph starts where the narrator pauses after a sentence.
+
+The draft is not the tale yet. Checked against four tales whose text the
+author had written down, it differed from that text in about 2 to 5 words
+in a hundred, and the marks pointed at about half of the real mistakes.
+So the whole draft is read against the recording, not only its marked
+places; names and place names go wrong most often (`Trox` for Troks,
+`Persi` for Perszi).
+
+The proofread tale goes into the story part of `cottages/<slug>.md`,
+between the title heading and the first section, as one blockquote with a
+paragraph for each paragraph of the draft, the form the other tales have.
+No mark may stay in it: the site and the app show the file as it is. A
+translation (`cottages/<code>/<slug>.md`) does not follow on its own;
+refresh it in the editor's translation mode.
+
+Drafts are working files. `*.transcript.txt` is ignored by git; keep them
+out of `packages/content/public` all the same, because that tree is
+published whole.
+
+`--language <code>` is for a recording in another language
+(`assets/stories/<code>/`). The settings were tuned and checked on the
+Polish recordings only.
 
 ## Interface conventions
 
