@@ -9,7 +9,23 @@ letterInvite: "Jesteśmy Ola i Wiktoria, siostry ogrodniczki. Mieszkamy na stary
 
 # Chatynka dwóch sióstr ogrodniczek
 
-> Ten stary dąb widział wiele, ale nigdy nie spodziewał się, że w jego konarze zamieszkają elfy :), a zamieszkały dwie siostry… Dlaczego akurat tutaj? Posłuchajcie.
+> Na skraju łąki, gdzie wiatr śmieje się w trawie, stał stary dąb. Tak piękny, że aż chciało się w nim zamieszkać. I właśnie to zrobiły dwie elfie siostry. Ola i Wiktoria.
+>
+> Widok miały jak marzenie, ale to nie był jedyny powód. Tuż obok mieszkały konie. Zarys i Persi.
+>
+> Trochę niezdarne, bardzo sympatyczne. [?I] niezwykle hojnie dzielące się tym, co pozostawiają za sobą.
+>
+> Wiecie o czym mówię?
+>
+> O kupie.
+>
+> Dla elfów to nie żadna zwyczajność, tylko mała kupa szczęścia, która potrafi zmienić pustkę w zieloną opowieść. Obie siostry miały niezwykły dar.
+>
+> Potrafiły budzić życie tam, gdzie ziemia dawno o nim zapomniała.
+>
+> Sadziły. Szeptały do nasion i tuliły liście do słońca. Ale nawet magia czasem potrzebuje wsparcia, stąd współpraca z chłopakami końmi. Bo ich kupa to nie tylko kupa, to pożywienie dla roślinek. A morał?
+>
+> Czasem to, co wygląda niepozornie, może być największym skarbem, jeśli tylko ktoś potrafi dostrzec w tym potencjał. [?– / Dzięki za uwagę]
 
 ## Mieszka tu
 

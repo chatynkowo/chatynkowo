@@ -9,9 +9,17 @@ letterInvite: "Jestem chatynka, która sama zaprasza gości. Mieszka we mnie bar
 
 # Chatynka, która zaprasza
 
-> Ta chatynka sama szuka gości. Jej drzwi lekko się uchylają, gdy ktoś z dobrym sercem przechodzi niedaleko.
-
-Mieszka w niej bardzo nieśmiały Elf, który nigdy nie mówi pierwszy. Ale gdy usiądziesz na progu i powiesz cicho "cześć" — usłyszysz, jak odpowiada ciepłym szeptem.
+> Na skraju ścieżki stał Domek, który nie chciał być tylko domkiem.
+>
+> Każdy, kto przy nim przystanął, nagle czuł ciekawość, taką, która każe iść dalej, zaglądać za zakręty, sprawdzać miejsca, obok których zwykle przechodzi się obojętnie.
+>
+> Domek nic nie mówił głośno, a jednak zapraszał.
+>
+> Szeptał w myślach, to nie koniec, poszukaj jeszcze.
+>
+> Najlepsze przygody zaczynają się od ciekawości i jednego małego kroku dalej.
+>
+> Zrób go z elfami z chatynek.
 
 ## Mieszka tu
 

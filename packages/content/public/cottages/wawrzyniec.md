@@ -9,8 +9,17 @@ letterInvite: "Jestem Wawrzyniec, stary elf znad wody. Niedawno zamieszkały obo
 
 # Chatynka Wawrzyńca
 
-> Niedawno, nie wiadomo skąd, pojawiły się w okolicy bobry, akurat tutaj postanowiły się osiedlić.
-> Elf Wawrzyniec tylko się ucieszył, bo w końcu ma z kim pływać i nie tylko :)
+> Na końcu wsi Podlesie, przy źródełku zamieszkał elw Wawrzyniec.
+>
+> Stary, ale jary i trochę dziwny. Czyli idealny [?elf].
+>
+> Kochał wodę, gadał ze zwierzętami i czasem śmiał się sam do siebie, ale tylko w ważnych sprawach.
+>
+> Aż tu nagle plusk! Pojawiły się bobry.
+>
+> – Budujemy to! – oznajmiły bez pytania. – No pięknie! Sąsiedzi z ogonem! – westchnął Wawrzyniec.
+>
+> Wieczorami siedzieli razem i gadali. [?Bobry opowiedziały / Bobro powiedziały], że kiedyś było tu więcej źródeł i nawet tartak działał. Było jeziorko, po którym ludzie pływali łódkami. – Woda wszystko pamięta – mruknął [?elf]. – To niech pamięta, jak robimy tu najlepszą, bobszą dzielnicę! – zaśmiały się bobry. I tak [?zaczęto / –]. Zaczęła się najbardziej elfowo -bobrza historia w całym Podlesiu.
 
 ## Mieszka tu
 

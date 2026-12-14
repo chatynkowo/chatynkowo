@@ -9,9 +9,25 @@ letterInvite: "Jesteśmy Czubata i Myszka. Czubata ma fryzurę z mchu, a Myszka 
 
 # Chatynka Czubatej i Myszki
 
-> Czubata to Elfka z bujną fryzurą z mchu, Myszka — jej najlepsza towarzyszka z długim ogonkiem i jeszcze dłuższą listą pomysłów.
-
-Razem prowadzą małą bibliotekę szeleszczących liści. Każdy liść to jedno opowiadanie; kto przyjdzie i posłucha szumu, ten pożyczył książkę.
+> Na skraju pustyni błędowskiej, tam gdzie piasek iskrzy się w słońcu jak złoty pył, mieszkała elfka o imieniu Czubata.
+>
+> Nie była sama. Od zawsze towarzyszyła jej mała myszka o błyszczących oczkach, która biegała szybciej niż wiatr między wydmami.
+>
+> Każdego ranka ruszały razem przed siebie. Czubata stawiała lekkie kroki mimo wieku, a myszka zostawiała na piasku mikroskopijne ślady łapek.
+>
+> Ścigały się, śmiały i chowały w cieniu suchych traw, obserwując jaszczurki i ptaki krążące nad pustynią.
+>
+> Pewnego dnia spotkały zmęczonego jeża, który zgubił drogę do swojego domu.
+>
+> Czubata bez wahania podała mu wodę, a myszka poprowadziła go bezpieczną ścieżką między krzakami.
+>
+> Jeż uśmiechnął się szeroko i zniknął w zaroślach. A pustynia zdawała się świecić jeszcze jaśniej. Od tamtej pory Czubata powtarzała wszystkim, których spotkała.
+>
+> Każde stworzenie jest ważne. Małe czy duże, szybkie czy powolne.
+>
+> Zadbajcie o nie.
+>
+> I tak biegały dalej przez piaski, pokazując światu, że prawdziwa magia to serce otwarte dla wszystkich.
 
 ## Mieszka tu
 

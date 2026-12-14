@@ -9,9 +9,35 @@ letterInvite: "Jestem Elfka, która ma bardzo duże serce. Pod moją chatynką k
 
 # Chatynka Elfki z dużą d...ą
 
-> Niektórzy mówią, że "d" oznacza dobroć, inni — duszę. Prawda jest taka, że Elfka ma po prostu bardzo duże serce.
-
-Pod jej chatynką zawsze leży miska mleka dla jeża i garść żołędzi dla wiewiórki. A gdy ktoś się zgubi, Elfka wychodzi boso na polanę i woła go po imieniu — nawet jeśli go nigdy nie spotkała.
+> Na skraju magicznego lasu wznosi się góra o dość zaskakującej nazwie – Dupnica.
+>
+> Wędrowcy często się zatrzymywali, drapali po głowach i pytali – dlaczego się tak nazywa?
+>
+> Odpowiedź nie jest jednoznaczna, ale na jej szczycie zamieszkała elfka, która bardzo polubiła to miejsce, bo było dziwnie ukształtowane.
+>
+> Najwyższa skała w okolicy miała wyjątkowo obły, miękko zaokrąglony kształt, jakby natura postanowiła sobie trochę pożartować. A że sama elfka miała imponująco krągłą sylwetkę, uznała, że ta góra idealnie do niej pasuje.
+>
+> – Tutaj jest po prostu zabawnie – mówiła z uśmiechem.
+>
+> Jej domek jest maleńki, zbudowany z patyków, kory i mchu.
+>
+> Z boku znajduje się niewielka przybudówka, specjalna, bo przeznaczona dla zagubionych pszczół.
+>
+> Elfka bardzo je kocha i docenia ich ciężką pracę.
+>
+> Kiedy któraś nie zdążyła wrócić do ula przed zmrokiem, mogła spędzić noc właśnie tam.
+>
+> Specjalnie dla swoich skrzydlatych przyjaciół elfka wydrążyła w małym pniaku zagłębienie, tworząc pszczele po idełko.
+>
+> Codziennie sprawdzała, czy jest w nim świeża woda. Szczególnie w upalne dni. A teraz uważaj.
+>
+> Jeśli kiedyś podczas spaceru trafisz na szczyt dupnicy i zobaczysz mały domek, boczną przybudówkę oraz pieniek z miseczką na wodę, zajrzyj do środka.
+>
+> Wlej trochę wody. Może właśnie dzięki tobie jakaś pszczoła wróci do domu bezpiecznie.
+>
+> A elfka gdziekolwiek wtedy będzie. Na pewno poczuje wdzięczne bzzzzzz.
+>
+> Unoszące się w powietrzu.
 
 ## Mieszka tu
 

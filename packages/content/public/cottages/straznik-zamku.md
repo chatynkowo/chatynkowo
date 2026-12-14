@@ -9,9 +9,35 @@ letterInvite: "Jestem Strażnik Zamku. Mieszkam obok starych murów, a nocą sł
 
 # Chatynka Strażnika Zamku
 
-> Chatynka Strażnika stoi blisko ruin prawdziwego zamku. Nocami słychać stamtąd brzęk zbroi — to Strażnik ćwiczy pamięć.
-
-Nie strzeże murów, lecz opowieści. Mówi, że każdy zamek, który upada, zapada w ludzkie serca jak ziarno, i kiedyś wyrasta z niego historia.
+> Tuż przy wjeździe na ruiny starego zamku w Bydlinie, gdzie mech porasta kamienie, a wiatr szepce dawne legendy, zamieszkał elf o imieniu Strzała. Nazwano go tak, bo poruszał się lekko jak wiatr i nigdy nie pozostawiał śladów.
+>
+> Dawno temu to miejsce znało tylko echo bitew i płacz koni.
+>
+> Ziemia była zmęczona, a kamienie nosiły w sobie pamięć gniewu. Strzała czuł to od pierwszego dnia, kiedy stanął pod drzewem wyrastającym przy drodze do ruin.
+>
+> Pień był stary, popękany, ale w jego środku tliło się życie.
+>
+> Elf dotknął kory i usłyszał cichy szept.
+>
+> Zostań! [?– / pomóż mi uleczyć to miejsce]
+>
+> Tak więc został. Z liści, gałęzi i kawałków znalezionego drewna zbudował domek na drzewie. Był mały, ale pełen światła. Z okiennicami [?położył / –]. Pomalowanymi na zielono i dzwoneczkami, które brzmiały jak śmiech dzieci.
+>
+> Każdego ranka strzała wieszał na gałęziach maleńkie amulety skory i kwiatów.
+>
+> Mówił, że to połapki na smutek.
+>
+> Z biegiem dni ludzie, którzy odwiedzali ruinę, mówili, że w Bydlinie coś się zmieniło.
+>
+> Cisza przestała być ciężka. Wiatr pachniał lasem, a nie kurzem.
+>
+> Nawet kamienie zamku jakby rozjaśniały w słońcu. Nikt nie widział elfa z bliska, tylko czasem błysk jego srebrnych włosów między liśćmi albo cień na ścieżce, gdy zachodziło słońce.
+>
+> Ale wszyscy wiedzieli, że tam jest.
+>
+> Pilnuje, by już nigdy nie działy się złe rzeczy.
+>
+> A gdy nocą nad ruinami przelatuje świetlik, mówią, że to strzała, który sprawdza, czy jego ukochany zamek dalej śpi spokojnie.
 
 ## Mieszka tu
 

@@ -9,9 +9,29 @@ letterInvite: "Jestem Janusz, stary elf. Pamiętam pierwszy śnieg na tej polani
 
 # Chatynka Starego Elfa
 
-> Stary Elf pamięta, jak pierwszy raz sypał śnieg na tej polanie. Ma tyle wiosen, że już przestał liczyć.
-
-Janusz zmienił swoje miejsce zamieszkania. teraz ma blisko do jaskini na Januszówce.
+> Dawno, dawno temu, choć nie aż tak dawno, jakby się mogło wydawać, wędrował po lasach elf o imieniu Janusz.
+>
+> Nie był to jednak elf od bajkowych uśmiechów i leśnych pieśni. No nie, Janusz był rozbójnikiem.
+>
+> Przez lata napadał na karawany leśnych kupców, podjadał borówki z cudzych spiżarni. No i potrafił zawinąć z ogniska pajdę chleba, zanim ktokolwiek mrugnął.
+>
+> Ale przyszedł taki dzień, kiedy Janusz się najadł.
+>
+> Dosłownie i metaforycznie.
+>
+> Zebrał ostatni worek kasztanów, usiadł na wzgórzu, spojrzał na las i powiedział.
+>
+> Starczy, [?jesie / jesień] bolą, kręgosłup trzeszczy, moje serce jakieś takie, ciche.
+>
+> Zbudował więc sobie domek na samej górze Januszówka.
+>
+> Maleńki, drewniany, z kominkiem zdobionym z kory. I drzwiczkami, tak małymi, że tylko... [?Tylko / –] w dobrym humorze się przez nie mieścił. [?A / –] [?od] tamtej pory nie ukradł ani jednego grzyba. Za to sam sadził mech, podlewał jagodziny i ostrzegał ptaki przed deszczem.
+>
+> Ludzie mówią, że jak idziesz lasem i słyszysz stukot kijów o kamienie, to Janusz patroluje teren. Pilnuje porządku, by żaden nowy rozbójnik nie rozpanoszył się zbyt śmiało.
+>
+> A jego domek? Podobno można go znaleźć tylko wtedy, gdy się go nie szuka.
+>
+> Bo Janusz najbardziej lubi tych, którzy przyszli tylko odpocząć i posłuchać szumu liści.
 
 ## Mieszka tu
 

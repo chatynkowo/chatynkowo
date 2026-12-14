@@ -9,9 +9,29 @@ letterInvite: "Jesteśmy Gwerda i Filinek, elfka i mała sowa. Gwerda wie, co dz
 
 # Chatynka Gwerdy i Filinka
 
-> Gwerda jest Elfką, a Filinek — małą, puchatą sową, która trzyma wachtę na dachu chatynki.
-
-Razem tworzą najlepszą parę w całym Chatynkowie: Gwerda wie, co się dzieje w dzień, Filinek — co się dzieje w nocy. Razem widzą cały świat.
+> Nie każda historia zaczyna się od wielkich przygód.
+>
+> Czasem zaczyna się od końcówki marchewki.
+>
+> W chatynce, na którą patrzysz, mieszka Gwerda.
+>
+> Elfia babcia o łagodnym spojrzeniu i sercu, rozpalonym jak piec, miłością do gotowania.
+>
+> Mieszka z nią Filinek, jej wnuczek. Elfiątko z milionem pytań na minutę i niespożytą energią.
+>
+> Filinek uwielbia zaglądać do garnka, który wieczorami bulgocze przy ich palenisku. W nim kolorowe i pachnące smaki z całego świata.
+>
+> Babcia Gwerda tłumaczy mu, że kuchnia to coś więcej niż tylko jedzenie. To szacunek do każdego składnika. A największą sztuką jest stworzyć coś dobrego z tego, co zostało. Kawałek warzywa, ziarenko przyprawy, kromka chleba, która poczekała dzień dłużej. Gwerda czerpie inspiracje z przepisów, które gromadziła od lat. Swoje dania przyprawia tajemniczym składnikiem.
+>
+> Pomysłowością.
+>
+> [?Filinek / Chwilinek] czasem pyta. Ale babciu, to już takie resztkowe. A Gwerda tylko się uśmiecha.
+>
+> Właśnie dlatego to ma sens, mój ty elfiku. Bo z końcówki też może być początek.
+>
+> A [?Gwerda uśmiecha. A / –] może [?ty] też masz swój przepis na danie resztkowe?
+>
+> Podzielisz się nim z Gwerdą?
 
 ## Mieszka tu
 

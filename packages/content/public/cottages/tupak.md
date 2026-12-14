@@ -9,9 +9,37 @@ letterInvite: "Jestem Tupak. Mieszkam obok sadzawki, w której śpią ważki. Co
 
 # Chatynka Elfa Tupaka
 
-> Tupak dostał swoje imię, bo lubi tupać w dębowy pień, by obudzić ważki w sadzawce niedaleko chatynki.
-
-Twierdzi, że świat zasypia, kiedy nikt go nie słucha. Dlatego co rano puka w drzewo trzy razy — za siebie, za las, i za kogoś, komu dzisiaj będzie smutno.
+> Przy drodze na Trox stało jedno drzewo inne niż wszystkie.
+>
+> Nie było stare ani ogromne. Po prostu miało gałęzie rozłożone tak szeroko, że dało się na nich postawić domek.
+>
+> Mieszkał w nim elf o imieniu Tupak.
+>
+> A tak go nazwano, bo chodził w wielkich drewniakach i zawsze było go słychać.
+>
+> Tup, tup, tup.
+>
+> Tup, tup, tup, mówiły zwierzęta.
+>
+> Tupak, poprawiały je ptaki.
+>
+> I tak już zostało.
+>
+> Elf lubił ludzi i zwierzęta, dlatego wybrał miejsce przy samej drodze na Trox.
+>
+> Każdy, kto tamtędy przechodził, wcześniej czy później zatrzymywał się pod jego drzewem, żeby chwilę pogadać.
+>
+> Najczęściej zaglądały tam dwa konie. [?Persi / Perszi]. I zarys.
+>
+> Zawsze miały nowe wieści z Podlesia.
+>
+> A Tupak słuchał.
+>
+> Kiedy ruszali dalej, wołał za nimi. Idźcie.
+>
+> Ale wracajcie z nową historią.
+>
+> Bo przy tym jednym drzewie, przy drodze na [?Trox / Troks], zawsze czekała kolejna opowieść.
 
 ## Mieszka tu
 

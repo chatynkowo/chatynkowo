@@ -9,9 +9,21 @@ letterInvite: "Jestem Strażnikiem Góry Zamczysko. Mieszkam na szczycie, gdzie 
 
 # Chatynka na Górze Zamczysko
 
-> Na szczycie Góry Zamczysko, tam gdzie skały układają się w szaniec, stoi chatynka pełna ech dawnych bitew.
-
-Jej mieszkaniec słyszał, jak kamienie mruczą stare rycerskie pieśni. Gdy przyjdziesz cicho i położysz dłoń na głazie — poczujesz, że serce góry wciąż bije.
+> Dawno temu, gdy lasy wokół Jaroszowca nie znały jeszcze huku maszyn, w tej skalnej chatce oplecionej korzeniami buków mieszkał jedyny w swoim rodzaju elf kruszcowy.
+>
+> Alerion nie przypominał istot z bajek. Jego skóra miała barwę rudy żelaza, a w jego oczach płonął blask czystego kalcytu. Choć sypiał pod dachem z mchu, jego królestwem były wilgotne korytarze jaskin ciągnące się pod twoimi stopami.
+>
+> Wszystko zmieniło się w XIX wieku, gdy w Jaroszowcu ruszyła kopalnia. Alerion z ukrycia obserwował ludzi drążących tunele.
+>
+> Pewnej nocy natknął się na młodego robotnika, którego uwięził nagły zawał. Elf nie pozostał obojętny. Używając [?swojej / swej] magii sprawił, że ściany zamczyska zaczęły cicho [?mruczeć / mruczyć]. Ten dźwięk, niczym podziemny drogowskaz, doprowadził ratowników prosto do uwięzionego chłopaka. Od tamtej pory Alerion stał się cichym stróżem góry. Podczas II wojny światowej, gdy okoliczni mieszkańcy szukali schronienia w jaskiniach, elf nocami rozświetlał najciemniejsze zakamarki błękitną poświatą, by nikt nie zabłądził. [?Został / –] w labiryncie skał.
+>
+> Dziś, choć Alerion przemienił się w ducha wiatru szeleszczącego w liściach, jego chatka wciąż tu trwa.
+>
+> Pamiętaj jednak, ukazuje się ona tylko tym, którzy szanują przyrodę.
+>
+> Jeśli zastygniesz na chwilę w bezruchu, może usłyszysz jego szept?
+>
+> Opowiada on o skarbach ukrytych w sercu Jury, których żaden kilof nigdy nie zdała wydobyć. Bo ich prawdziwą wartością jest tajemnica, której Alerion strzeża do dziś.
 
 ## Mieszka tu
 

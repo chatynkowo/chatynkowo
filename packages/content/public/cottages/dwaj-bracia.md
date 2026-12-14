@@ -9,9 +9,23 @@ letterInvite: "Jesteśmy dwaj bracia bliźniacy. Jeden z nas lubi poranki, a dru
 
 # Chatynka dwóch Braci
 
-> Dwóch Elfów, bliźniaków, dzieli jedną chatynkę. Jeden wstaje o świcie, drugi — o zmierzchu. Widzieli się tylko dwa razy w życiu.
-
-Zostawiają sobie karteczki pod kamieniem. Zna je tylko las. Gdy pewnego dnia jedna z karteczek przyfrunie do Ciebie na wietrze — przeczytaj ją z uśmiechem i puść dalej.
+> Dawno temu w głębi lasu żyły dwa elfy. Bracia.
+>
+> Jeden słyszał muzykę w każdym szumie liści i grał tak, że nawet kamienie zdawały się tańczyć.
+>
+> Drugi malował świat barwami, których nikt poza nim nie widział.
+>
+> Potrafił zaczarować szary poranek w złote popołudnie. Nie.
+>
+> Ich marzenia były lekkie jak wiatr, a dni płynęły jak pieśń.
+>
+> Lecz las, choć pełen piękna, nie karmił [?głodnych / chłodnych] brzuchów. I gdy nadeszły trudniejsze czasy, elfy odłożyły [?lutnie / lutnię] i pędzel, wzięły do rąk siekiery i młotki. Zaczęły stawiać domy. Nie dla siebie, a dla innych stworzeń, by miały gdzie schronić się przed deszczem i zimą.
+>
+> I tak [?muzyczka / –]. Muzyka zamieniła się w rytm młotów, a obrazy w rysunki ścian i dachów.
+>
+> Bracia zrozumieli wtedy, że sztuka ma wiele kształtów, a tworzenie nie zawsze wygląda tak, jak się śniło.
+>
+> Bo dom, w którym ktoś znajdzie ciepło i światło, bywa większym dziełem niż najpiękniejszy obraz czy melodia.
 
 ## Mieszka tu
 

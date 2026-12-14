@@ -9,9 +9,33 @@ letterInvite: "Jesteśmy siostry Jasenna i Nieszka. Mieszkamy wysoko, między tr
 
 # Chatynka na Skalnych Iglicach
 
-> Jego chatynka wisi między trzema białymi turniami. Wiatr, który się tam wspina, przynosi wieści z dalekich dolin.
-
-Mieszkaniec zna mowę skał — a one, jak wiadomo, są powściągliwe, ale kiedy już się odezwą, zapamiętujesz to na zawsze.
+> Dawno, dawno temu, wśród łagodnych wzgórz i zielonych dolin, żyło rodzeństwo. Dwie siostry oraz ich brat. Byli sierotami, którzy odziedziczyli po rodzicach niewielką posiadłość, kawałek grzyznej ziemi, mały dom i skrzynię z oszczędnościami.
+>
+> Choć niewiele wystarczało im do szczęścia.
+>
+> Przez wiele lat żyli zgodnie, dzieląc się pracą i chlebem. Jednak gdy nadszedł czas podziału spadku, [?między rodzeństwem / międzyrodzeństwem] zakiełkowała chciwość.
+>
+> Młodsza z sióstr pragnęła większej części, twierdząc, że pracowała najciężej.
+>
+> Starsza uważała, że to ona opiekowała się domem.
+>
+> Brat silny, ale porywczy, zażądał wszystkiego, grożąc, że odejdzie i zostawi siostry na pastwę losu.
+>
+> Kłótnia przerodziła się w krzyk, a krzyk w [?przykleństwie / przykleństwa]. Słowa ostre, jak noże przeciały dawne więzi.
+>
+> Wtedy znagła. Ziemia zadrżała, a niebo poszarzało.
+>
+> Na oczach pobliskich pasterzy rodzeństwo zamieniło się w trzy wielkie skały, które do dziś stoją obok siebie na wysokim wzgórzu.
+>
+> Blisko, lecz każda samotna, odwrócona plecami do pozostałych.
+>
+> Od tamtej pory skałami opiekują się trzy elfy. Dwie elfki, Jasenna i Nieszka, oraz elf Witomir.
+>
+> Mieszkają oni w maleńkich, magicznych chatynkach na szczytach skał.
+>
+> Elfki zamieszkały razem, bo wierzą w siostrzaną więź, której nie wolno zniszczyć.
+>
+> Witomir mieszka osobno, ale tuż obok, bo wie, że gniew nie może kierować sercem.
 
 ## Mieszka tu
 
