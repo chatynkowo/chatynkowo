@@ -15,7 +15,7 @@ letterInvite: "Jesteśmy Gwerda i Filinek, elfka i mała sowa. Gwerda wie, co dz
 >
 > W chatynce, na którą patrzysz, mieszka Gwerda.
 >
-> Elfia babcia o łagodnym spojrzeniu i sercu, rozpalonym jak piec, miłością do gotowania.
+> Elfia babcia o łagodnym spojrzeniu i sercu rozpalonym jak piec, miłością do gotowania.
 >
 > Mieszka z nią Filinek, jej wnuczek. Elfiątko z milionem pytań na minutę i niespożytą energią.
 >
@@ -25,11 +25,11 @@ letterInvite: "Jesteśmy Gwerda i Filinek, elfka i mała sowa. Gwerda wie, co dz
 >
 > Pomysłowością.
 >
-> [?Filinek / Chwilinek] czasem pyta. Ale babciu, to już takie resztkowe. A Gwerda tylko się uśmiecha.
+> Filinek czasem pyta. Ale babciu, to już takie resztkowe. A Gwerda tylko się uśmiecha.
 >
 > Właśnie dlatego to ma sens, mój ty elfiku. Bo z końcówki też może być początek.
 >
-> A [?Gwerda uśmiecha. A / –] może [?ty] też masz swój przepis na danie resztkowe?
+> A może ty też masz swój przepis na danie resztkowe?
 >
 > Podzielisz się nim z Gwerdą?
 

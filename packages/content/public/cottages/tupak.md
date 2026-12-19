@@ -9,7 +9,7 @@ letterInvite: "Jestem Tupak. Mieszkam obok sadzawki, w której śpią ważki. Co
 
 # Chatynka Elfa Tupaka
 
-> Przy drodze na Trox stało jedno drzewo inne niż wszystkie.
+> Przy drodze na Troks stało jedno drzewo inne niż wszystkie.
 >
 > Nie było stare ani ogromne. Po prostu miało gałęzie rozłożone tak szeroko, że dało się na nich postawić domek.
 >
@@ -19,17 +19,17 @@ letterInvite: "Jestem Tupak. Mieszkam obok sadzawki, w której śpią ważki. Co
 >
 > Tup, tup, tup.
 >
-> Tup, tup, tup, mówiły zwierzęta.
+> Tuuup, tuuup, mówiły zwierzęta.
 >
 > Tupak, poprawiały je ptaki.
 >
 > I tak już zostało.
 >
-> Elf lubił ludzi i zwierzęta, dlatego wybrał miejsce przy samej drodze na Trox.
+> Elf lubił ludzi i zwierzęta, dlatego wybrał miejsce przy samej drodze na Troks.
 >
 > Każdy, kto tamtędy przechodził, wcześniej czy później zatrzymywał się pod jego drzewem, żeby chwilę pogadać.
 >
-> Najczęściej zaglądały tam dwa konie. [?Persi / Perszi]. I zarys.
+> Najczęściej zaglądały tam dwa konie. Perszi i Zarys.
 >
 > Zawsze miały nowe wieści z Podlesia.
 >
@@ -39,7 +39,7 @@ letterInvite: "Jestem Tupak. Mieszkam obok sadzawki, w której śpią ważki. Co
 >
 > Ale wracajcie z nową historią.
 >
-> Bo przy tym jednym drzewie, przy drodze na [?Trox / Troks], zawsze czekała kolejna opowieść.
+> Bo przy tym jednym drzewie, przy drodze na Troks, zawsze czekała kolejna opowieść.
 
 ## Mieszka tu
 

@@ -9,19 +9,19 @@ letterInvite: "Jesteśmy dwaj bracia bliźniacy. Jeden z nas lubi poranki, a dru
 
 # Chatynka dwóch Braci
 
-> Dawno temu w głębi lasu żyły dwa elfy. Bracia.
+> Dawno temu w głębi lasu żyły dwa elfy - bracia.
 >
 > Jeden słyszał muzykę w każdym szumie liści i grał tak, że nawet kamienie zdawały się tańczyć.
 >
 > Drugi malował świat barwami, których nikt poza nim nie widział.
 >
-> Potrafił zaczarować szary poranek w złote popołudnie. Nie.
+> Potrafił zaczarować szary poranek w złote popołudnie.
 >
 > Ich marzenia były lekkie jak wiatr, a dni płynęły jak pieśń.
 >
-> Lecz las, choć pełen piękna, nie karmił [?głodnych / chłodnych] brzuchów. I gdy nadeszły trudniejsze czasy, elfy odłożyły [?lutnie / lutnię] i pędzel, wzięły do rąk siekiery i młotki. Zaczęły stawiać domy. Nie dla siebie, a dla innych stworzeń, by miały gdzie schronić się przed deszczem i zimą.
+> Lecz las, choć pełen piękna, nie karmił głodnych brzuchów. I gdy nadeszły trudniejsze czasy, elfy odłożyły lutnię i pędzel, wzięły do rąk siekiery i młotki. Zaczęły stawiać domy. Nie dla siebie, a dla innych stworzeń, by miały gdzie schronić się przed deszczem i zimą.
 >
-> I tak [?muzyczka / –]. Muzyka zamieniła się w rytm młotów, a obrazy w rysunki ścian i dachów.
+> I tak muzyka zamieniła się w rytm młotów, a obrazy w rysunki ścian i dachów.
 >
 > Bracia zrozumieli wtedy, że sztuka ma wiele kształtów, a tworzenie nie zawsze wygląda tak, jak się śniło.
 >

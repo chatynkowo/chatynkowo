@@ -21,7 +21,7 @@ letterInvite: "Jesteśmy Czubata i Myszka. Czubata ma fryzurę z mchu, a Myszka 
 >
 > Czubata bez wahania podała mu wodę, a myszka poprowadziła go bezpieczną ścieżką między krzakami.
 >
-> Jeż uśmiechnął się szeroko i zniknął w zaroślach. A pustynia zdawała się świecić jeszcze jaśniej. Od tamtej pory Czubata powtarzała wszystkim, których spotkała.
+> Jeż uśmiechnął się szeroko i zniknął w zaroślach. A pustynia zdawała się świecić jeszcze jaśniej. Od tamtej pory Czubata powtarzała wszystkim, których spotkała:
 >
 > Każde stworzenie jest ważne. Małe czy duże, szybkie czy powolne.
 >

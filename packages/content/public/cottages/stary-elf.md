@@ -21,11 +21,11 @@ letterInvite: "Jestem Janusz, stary elf. Pamiętam pierwszy śnieg na tej polani
 >
 > Zebrał ostatni worek kasztanów, usiadł na wzgórzu, spojrzał na las i powiedział.
 >
-> Starczy, [?jesie / jesień] bolą, kręgosłup trzeszczy, moje serce jakieś takie, ciche.
+> Starczy, mięśnie bolą, kręgosłup trzeszczy, moje serce jakieś takie, ciche.
 >
 > Zbudował więc sobie domek na samej górze Januszówka.
 >
-> Maleńki, drewniany, z kominkiem zdobionym z kory. I drzwiczkami, tak małymi, że tylko... [?Tylko / –] w dobrym humorze się przez nie mieścił. [?A / –] [?od] tamtej pory nie ukradł ani jednego grzyba. Za to sam sadził mech, podlewał jagodziny i ostrzegał ptaki przed deszczem.
+> Maleńki, drewniany, z kominkiem zdobionym z kory. I drzwiczkami, tak małymi, że tylko... w dobrym humorze się przez nie mieścił. Od tamtej pory nie ukradł ani jednego grzyba. Za to sam sadził mech, podlewał jagodziny i ostrzegał ptaki przed deszczem.
 >
 > Ludzie mówią, że jak idziesz lasem i słyszysz stukot kijów o kamienie, to Janusz patroluje teren. Pilnuje porządku, by żaden nowy rozbójnik nie rozpanoszył się zbyt śmiało.
 >

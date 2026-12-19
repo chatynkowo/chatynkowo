@@ -19,13 +19,13 @@ letterInvite: "Jestem Strażnik Zamku. Mieszkam obok starych murów, a nocą sł
 >
 > Elf dotknął kory i usłyszał cichy szept.
 >
-> Zostań! [?– / pomóż mi uleczyć to miejsce]
+> Zostań! Pomóż mi uleczyć to miejsce.
 >
-> Tak więc został. Z liści, gałęzi i kawałków znalezionego drewna zbudował domek na drzewie. Był mały, ale pełen światła. Z okiennicami [?położył / –]. Pomalowanymi na zielono i dzwoneczkami, które brzmiały jak śmiech dzieci.
+> Tak więc został. Z liści, gałęzi i kawałków znalezionego drewna zbudował domek na drzewie. Był mały, ale pełen światła. Z okiennicami pomalowanymi na zielono i dzwoneczkami, które brzmiały jak śmiech dzieci.
 >
-> Każdego ranka strzała wieszał na gałęziach maleńkie amulety skory i kwiatów.
+> Każdego ranka strzała wieszał na gałęziach maleńkie amulety z kory i kwiatów.
 >
-> Mówił, że to połapki na smutek.
+> Mówił, że to pułapki na smutek.
 >
 > Z biegiem dni ludzie, którzy odwiedzali ruinę, mówili, że w Bydlinie coś się zmieniło.
 >
@@ -37,7 +37,7 @@ letterInvite: "Jestem Strażnik Zamku. Mieszkam obok starych murów, a nocą sł
 >
 > Pilnuje, by już nigdy nie działy się złe rzeczy.
 >
-> A gdy nocą nad ruinami przelatuje świetlik, mówią, że to strzała, który sprawdza, czy jego ukochany zamek dalej śpi spokojnie.
+> A gdy nocą nad ruinami przelatuje świetlik, mówią, że to Strzała, który sprawdza, czy jego ukochany zamek dalej śpi spokojnie.
 
 ## Mieszka tu
 

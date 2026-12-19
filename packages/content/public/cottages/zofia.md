@@ -17,13 +17,13 @@ letterInvite: "Jestem Zofia. Mieszkam w małej skalnej dziurze pod zamkiem Rabsz
 >
 > Niby wszyscy słyszeli, że istnieje, ale nikt nigdy go nie znalazł. Jakby tunel sam wybierał, komu chce się pokazać.
 >
-> W jego sercu, tam gdzie ściany lśnią od wilkoci, [?nie czuł się. W tym miejscu, w którym / niczym] odlane ze srebra, czeka na nią Iwo. Poznaliście go już?
+> W jego sercu, tam gdzie ściany lśnią od wilgoci, niczym odlane ze srebra, czeka na nią Iwo. Poznaliście go już?
 >
 > To elf przybysz, wędrowiec spoza murów, którego płaszcz zawsze pachnie wiatrem i daleką drogą.
 >
-> Iwo zna tysiące dziwnych opowieści i ma ten cudowny dar, że zawsze [?przenosi / przynosi] o jedną historię więcej niż potrzeba.
+> Iwo zna tysiące dziwnych opowieści i ma ten cudowny dar, że zawsze przynosi o jedną historię więcej niż potrzeba.
 >
-> Opowiada jej o nietoperzu perfekcjoniście, który próbował sypiać na stojąco, by wyglądać bardziej profesjonalnie. Przed [?starszyzną / starszycną] jaskini.
+> Opowiada jej o nietoperzu perfekcjoniście, który próbował sypiać na stojąco, by wyglądać bardziej profesjonalnie. Przed starszyzną jaskini.
 >
 > Wspomina o upartym kamieniu, który tak bardzo obraził się na ulewę, że postanowił zostać suchy na przekór całemu niebu, zmuszając krople deszczu, by omijały go szerokim łukiem.
 >
@@ -31,7 +31,7 @@ letterInvite: "Jestem Zofia. Mieszkam w małej skalnej dziurze pod zamkiem Rabsz
 >
 > Opowiada o echem niosących się krokach turystów, o drobiazgach, które dla innych są niczym, a dla niej są początkiem opowieści.
 >
-> I tak noc [?ponosiła. Do / po] nocy, w cichym tunelu pod ziemią, tka się coś cenniejszego niż wszystkie skarby razem wzięte.
+> I tak noc po nocy, w cichym tunelu pod ziemią, tka się coś cenniejszego niż wszystkie skarby razem wzięte.
 >
 > Ich przyjaźń.
 >
@@ -39,7 +39,7 @@ letterInvite: "Jestem Zofia. Mieszkam w małej skalnej dziurze pod zamkiem Rabsz
 >
 > Liczy się tylko to, że jedno serce słucha, a drugie chce bić rytmem nowej opowieści.
 >
-> A morał? Nie bój się pielęgnować pasji, które świat nazywa [?niepokojem / –]. Niepoważnymi.
+> A morał? Nie bój się pielęgnować pasji, które świat nazywa niepoważnymi.
 >
 > Prawdziwe bogactwo to odwaga bycia sobą i znalezienia kogoś, kto w twoich najdziwniejszych historiach odnajdzie własny dom.
 >

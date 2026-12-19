@@ -13,11 +13,11 @@ letterInvite: "Jestem Elfka, która ma bardzo duże serce. Pod moją chatynką k
 >
 > Wędrowcy często się zatrzymywali, drapali po głowach i pytali – dlaczego się tak nazywa?
 >
-> Odpowiedź nie jest jednoznaczna, ale na jej szczycie zamieszkała elfka, która bardzo polubiła to miejsce, bo było dziwnie ukształtowane.
+> Odpowiedź nie jest jednoznaczna. Ale na jej szczycie zamieszkała elfka, która bardzo polubiła to miejsce, bo było dziwnie ukształtowane.
 >
 > Najwyższa skała w okolicy miała wyjątkowo obły, miękko zaokrąglony kształt, jakby natura postanowiła sobie trochę pożartować. A że sama elfka miała imponująco krągłą sylwetkę, uznała, że ta góra idealnie do niej pasuje.
 >
-> – Tutaj jest po prostu zabawnie – mówiła z uśmiechem.
+> Tutaj jest po prostu zabawnie – mówiła z uśmiechem.
 >
 > Jej domek jest maleńki, zbudowany z patyków, kory i mchu.
 >
@@ -27,7 +27,7 @@ letterInvite: "Jestem Elfka, która ma bardzo duże serce. Pod moją chatynką k
 >
 > Kiedy któraś nie zdążyła wrócić do ula przed zmrokiem, mogła spędzić noc właśnie tam.
 >
-> Specjalnie dla swoich skrzydlatych przyjaciół elfka wydrążyła w małym pniaku zagłębienie, tworząc pszczele po idełko.
+> Specjalnie dla swoich skrzydlatych przyjaciół elfka wydrążyła w małym pniaku zagłębienie, tworząc pszczele poidełko.
 >
 > Codziennie sprawdzała, czy jest w nim świeża woda. Szczególnie w upalne dni. A teraz uważaj.
 >

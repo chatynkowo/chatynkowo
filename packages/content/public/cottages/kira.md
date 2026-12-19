@@ -23,10 +23,11 @@ letterInvite: "Jestem Kira. Nie umiem się zdecydować, czy poczęstować gości
 >
 > Dlatego Kira codziennie patroluje skałę. Zagląda między kamienie, pod krzewy i w każdy zakamarek.
 >
-> — Oho! Kolejny okaz rzadkiego gatunku „Papierus Pospolitus” — wzdycha, podnosząc papierek. — Występuje on głównie tam, gdzie człowiekowi było za daleko do kosza, albo jego własnej kieszeni :) (mruczy dalej pod nosem )
+> — Oho! Kolejny okaz rzadkiego gatunku „Papierus Pospolitus” — wzdycha, podnosząc papierek. — Występuje on głównie tam, gdzie człowiekowi było za daleko do kosza, albo jego własnej kieszeni (mruczy dalej pod nosem )
 >
 > Kira wierzy, że warto przypominać ludziom o dbaniu o przyrodę i chwała jej za to !!! Mówi że
-> — Skały są od leżenia, drzewa od szumienia, ptaki od śpiewania, a śmieci od trafiania do kosza. To naprawdę prosty podział obowiązków!!!
+> skały są od leżenia, drzewa od szumienia, ptaki od śpiewania, a śmieci od trafiania do kosza. To naprawdę prosty podział obowiązków!!!
+>
 > A morał:
 >
 > Nie zawsze najważniejsze jest to, kim jesteśmy. Znacznie ważniejsze jest to, jaki ślad zostawiamy po sobie. Bo świat dużo dłużej pamięta nasze czyny niż nasze etykietki.

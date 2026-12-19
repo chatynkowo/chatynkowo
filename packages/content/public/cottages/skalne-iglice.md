@@ -9,11 +9,11 @@ letterInvite: "Jesteśmy siostry Jasenna i Nieszka. Mieszkamy wysoko, między tr
 
 # Chatynka na Skalnych Iglicach
 
-> Dawno, dawno temu, wśród łagodnych wzgórz i zielonych dolin, żyło rodzeństwo. Dwie siostry oraz ich brat. Byli sierotami, którzy odziedziczyli po rodzicach niewielką posiadłość, kawałek grzyznej ziemi, mały dom i skrzynię z oszczędnościami.
+> Dawno, dawno temu, wśród łagodnych wzgórz i zielonych dolin, żyło rodzeństwo. Dwie siostry oraz ich brat. Byli sierotami, którzy odziedziczyli po rodzicach niewielką posiadłość, kawałek rzyznej ziemi, mały dom i skrzynię z oszczędnościami.
 >
 > Choć niewiele wystarczało im do szczęścia.
 >
-> Przez wiele lat żyli zgodnie, dzieląc się pracą i chlebem. Jednak gdy nadszedł czas podziału spadku, [?między rodzeństwem / międzyrodzeństwem] zakiełkowała chciwość.
+> Przez wiele lat żyli zgodnie, dzieląc się pracą i chlebem. Jednak gdy nadszedł czas podziału spadku, między rodzeństwem zakiełkowała chciwość.
 >
 > Młodsza z sióstr pragnęła większej części, twierdząc, że pracowała najciężej.
 >
@@ -21,9 +21,9 @@ letterInvite: "Jesteśmy siostry Jasenna i Nieszka. Mieszkamy wysoko, między tr
 >
 > Brat silny, ale porywczy, zażądał wszystkiego, grożąc, że odejdzie i zostawi siostry na pastwę losu.
 >
-> Kłótnia przerodziła się w krzyk, a krzyk w [?przykleństwie / przykleństwa]. Słowa ostre, jak noże przeciały dawne więzi.
+> Kłótnia przerodziła się w krzyk, a krzyk w przekleństwa. Słowa ostre, jak noże przeciały dawne więzi.
 >
-> Wtedy znagła. Ziemia zadrżała, a niebo poszarzało.
+> Wtedy z nagła ziemia zadrżała, a niebo poszarzało.
 >
 > Na oczach pobliskich pasterzy rodzeństwo zamieniło się w trzy wielkie skały, które do dziś stoją obok siebie na wysokim wzgórzu.
 >

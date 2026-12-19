@@ -9,7 +9,7 @@ letterInvite: "Jestem chatynka, która sama zaprasza gości. Mieszka we mnie bar
 
 # Chatynka, która zaprasza
 
-> Na skraju ścieżki stał Domek, który nie chciał być tylko domkiem.
+> Na skraju ścieżki stał domek, który nie chciał być tylko domkiem.
 >
 > Każdy, kto przy nim przystanął, nagle czuł ciekawość, taką, która każe iść dalej, zaglądać za zakręty, sprawdzać miejsca, obok których zwykle przechodzi się obojętnie.
 >
