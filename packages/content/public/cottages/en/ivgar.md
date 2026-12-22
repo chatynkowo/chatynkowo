@@ -3,21 +3,19 @@ title: Ivgar
 slug: ivgar
 occupant: Ivgar
 virtue: Perseverance
-letterFound: "I am Ivgar. My cottage stands in a place that is hard to reach. Today you walked all the way to me, step by step, and did not give up on the way. I am proud of you. Our motto is: perseverance. Whoever does not give up reaches the goal."
-letterInvite: "I am Ivgar. I live far away, where the wind blows, and the road to me is long. But whoever reaches me knows it was worth it. Come and visit me. Just do not give up on the way."
 ---
 
 # Ivgar
 
-Once upon a time, about 300 years ago, an elf named Ingvar lived by one of Sweden’s lakes. He was only 8 centimetres tall, but he had enough energy to do the work of three!
-
-He helped people drain parts of the lake, where iron ore was being extracted. He knew everything about water, mud and wet, messy work.
-
-When the work was finished, Ingvar didn't know what to do with himself. So he built a little cottage and a tiny wooden hut in a nearby tree. Inside, he placed a book where people could write down their stories.
-
-And so, the former lake-dwelling helper became the keeper of human memories.
-
-Because even the smallest among us can preserve the biggest stories.
+Once upon a time, well, about 300 years ago, an elf named Ivgar settled by a lake whose bottom still remembers the days when ore was mined there.
+When he was younger, Ingvar worked in a mine. Because of his small stature, he wasn’t a miner himself, but he supported the miners mentally :) He sang songs to them and warned them of danger with his whistles.
+He loved challenges, dark tunnels, and coming home looking as if he had just fought a battle with the earth itself.
+One day, the mine was closed. Ingvar spent a long time wondering what an elf was supposed to do with his life after his underground career came to an end. As it turned out, there was no sensible guidebook on the subject.
+Eventually, with the help of some human friends, he built a little elf house and a wooden box in a tree. Inside, he placed a book where anyone could write down their own story.
+Ivgar reads these stories, remembers them, and keeps them safe.
+And so, the former miner found himself a new mine. Only this time, instead of ore, he digs up human stories.
+**The moral:**
+When one story comes to an end, it doesn’t mean the whole tale is over. Sometimes, it’s simply time to find a new mine.
 
 ## What to do when you reach the cottage?
 
