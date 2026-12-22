@@ -3,26 +3,24 @@ title: "Chatynka drwala Dębomira"
 slug: drwal
 occupant: Dębomir
 virtue: "siła i wytrzymałość"
-letterFound: "Jestem Dębomir, drwal. Mam wielką siekierę, ale najbardziej lubię patrzeć na drzewa, które rosną. Dziś mnie odwiedziliście i razem patrzyliśmy na las. Nasze hasło to: siła i wytrzymałość. Prawdziwa siła to także umieć nie wycinać."
-letterInvite: "Jestem Dębomir, drwal z lasu. Nie każdy drwal ścina drzewa, ja wolę je oglądać. Czasem trzeba spojrzeć na las inaczej, żeby go zrozumieć. Przyjdźcie mnie odwiedzić. Pokażę Wam moje ulubione drzewa."
 ---
 
 # Chatynka drwala
 
 > Historia o leśniku. Dębomir i pieśń stu liści.
->
-> Nocą, gdy księżyc przechyla się nad horyzontem, w lesie rozlega się głuchy odgłos uderzeń. To nie echo wojny, lecz rytm pracy Dębomira - elfa leśnika. U pasa nosi on siekierę, której ostrze błyszczy się w blasku gwiazd, ale nie po to, by niszczyć las, tylko by go ratować.
->
+> 
+> Nocą, gdy księżyc przechyla się nad horyzontem, w lesie rozlega się głuchy odgłos uderzeń. To nie echo wojny, lecz rytm pracy Dębomira - elfa leśnika. 
+> U pasa nosi on siekierę, której ostrze błyszczy się w blasku gwiazd, ale nie po to, by niszczyć las, tylko by go ratować.
 > Dębomir zna każde drzewo, tak jak pasterz zna swoje owce. Widzi, które konary są kruche, które pnie toczą szkodniki, a które drzewo, choć dumne i wysokie, zaczyna słabnąć i zagrażać innym.
->
+> 
 > Wtedy elf unosi siekierę i jednym pewnym ciosem kończy cierpienie chorego drzewa. Z jego drewna powstają schronienia dla zwierząt i ogniska, przy których ludzie grzeją dłonie, ale w jego miejscu zawsze wyrasta nowe życie. Pewnego roku do lasu przyszła zaraza korników. Dęby, buki, sosny i świerki, jeden po drugim, traciły liście i igły, a las cichł.
->
+> 
 > Ludzie z pobliskich wiosek bali się, że wkrótce zostanie tylko martwe pustkowie. Wtedy zjawił się Dębomir, mówiąc: Mojo siekiero dziś spać nie bedzie! Dopóki każdy chory kawałek drzewa nie pójdzie w piach.
->
+> 
 > Siekiera w jego dłoniach stała się strażnicą równowagi. Usuwał chore drzewa, by ocalić setki innych.
->
+> 
 > Choć ziemia była pełna świeżych pni, to w ich cieniu kiełkowały nowe dęby, buki, sosny i świerki, silniejsze niż ich poprzednicy. Od tej pory, kiedy ktoś zobaczy w lesie świeżo ścięty pień, mówi, to nie zniszczenie, to znak, że Dębomir czuwa.
->
+> 
 > Prawdziwa troska o naturę to także odwaga, by poświęcić część, aby ocalić całość.
 
 ## Mieszka tu
