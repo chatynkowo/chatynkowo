@@ -3,23 +3,19 @@ title: "Chatynka Wawrzyńca"
 slug: wawrzyniec
 occupant: Wawrzyniec
 virtue: "starość to radość"
-letterFound: "Jestem Wawrzyniec. Mieszkam nad wodą razem z rodziną bobrów, które niedawno się tu sprowadziły. Dziś mnie odwiedziliście i pomachaliście bobrom, a bobry pomachały ogonami. Nasze hasło to: starość to radość. Na zabawę nigdy nie jest za późno."
-letterInvite: "Jestem Wawrzyniec, stary elf znad wody. Niedawno zamieszkały obok mnie bobry i w końcu mam z kim pływać. Przyjdźcie mnie odwiedzić. Pokażę Wam tamę, którą zbudowały bobry."
 ---
 
 # Chatynka Wawrzyńca
 
 > Na końcu wsi Podlesie, przy źródełku zamieszkał elw Wawrzyniec.
->
 > Stary, ale jary i trochę dziwny. Czyli idealny elf.
->
 > Kochał wodę, gadał ze zwierzętami i czasem śmiał się sam do siebie, ale tylko w ważnych sprawach.
->
 > Aż tu nagle plusk! Pojawiły się bobry.
->
 > – Budujemy to! – oznajmiły bez pytania. – No pięknie! Sąsiedzi z ogonem! – westchnął Wawrzyniec.
->
-> Wieczorami siedzieli razem i gadali. Bobry opowiedziały, że kiedyś było tu więcej źródeł i nawet tartak działał. Było jeziorko, po którym ludzie pływali łódkami. Woda wszystko pamięta – mruknął elf. To niech pamięta, jak robimy tu najlepszą, bobszą dzielnicę! – zaśmiały się bobry. I tak zaczęła się najbardziej elfowo-bobrza historia w całym Podlesiu.
+> Wieczorami siedzieli razem i gadali. Bobry opowiedziały, że kiedyś było tu więcej źródeł i nawet tartak działał. Było jeziorko, po którym ludzie pływali łódkami.
+> \- Woda wszystko pamięta – mruknął elf\. 
+> \- To niech pamięta\, jak robimy tu najlepszą\, bobrzą dzielnicę\! – zaśmiały się bobry\. 
+> I tak zaczęła się najbardziej elfowo-bobrza historia w całym Podlesiu.
 
 ## Mieszka tu
 
